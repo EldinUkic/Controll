@@ -1,0 +1,26 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="320" rx="28" fill="#0A1220"/>
+  <rect x="36" y="36" width="1208" height="248" rx="22" fill="#0F1C31" stroke="#233F63"/>
+  <g>
+    <rect x="88" y="94" width="238" height="132" rx="18" fill="#132540"/>
+    <text x="120" y="135" fill="#F5FAFF" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">1. Pick Server</text>
+    <text x="120" y="174" fill="#9CBCD7" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">Choose a saved host</text>
+    <text x="120" y="202" fill="#9CBCD7" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">from the GUI list</text>
+  </g>
+  <g>
+    <rect x="522" y="94" width="238" height="132" rx="18" fill="#132540"/>
+    <text x="553" y="135" fill="#F5FAFF" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">2. Click Connect</text>
+    <text x="553" y="174" fill="#9CBCD7" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">The app builds the</text>
+    <text x="553" y="202" fill="#9CBCD7" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">right SSH command</text>
+  </g>
+  <g>
+    <rect x="956" y="94" width="238" height="132" rx="18" fill="#132540"/>
+    <text x="986" y="135" fill="#F5FAFF" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">3. Real Terminal</text>
+    <text x="986" y="174" fill="#9CBCD7" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">A native terminal opens</text>
+    <text x="986" y="202" fill="#9CBCD7" font-family="Avenir Next, Segoe UI, Arial, sans-serif" font-size="20">and starts the session</text>
+  </g>
+  <path d="M343 160H503" stroke="#28C7A7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M488 146L517 160L488 174" stroke="#28C7A7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M777 160H937" stroke="#28C7A7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M922 146L951 160L922 174" stroke="#28C7A7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
